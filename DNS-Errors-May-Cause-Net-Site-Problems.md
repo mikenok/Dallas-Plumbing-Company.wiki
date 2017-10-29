@@ -12,7 +12,7 @@ If you run a "DNS Report" (you can find a great DNS record online at dnsstuff. c
 
 Glue at parent nameservers, Mismatched glue error
 
-This particular means that your registrar probably has your nameservers listed incorrectly. This species is most likely to take place if you have custom nameservers. Be sure the IP addresses at the domain registry match the IP address of the server. If you have shared hosting and do not have access to DNS on your server, please ask your server administrator for the correct designations. This may also be caused if your domain's TLD (". com" or ". net" or ". org" for instance) does not match the TLD of the nameserver. This will not cause your DNS to fall short. But it might cause a tiny bit of slowing. It is usually not worrying about.
+This particular means that your registrar probably has your nameservers listed incorrectly. This species is most likely to take place if you have custom nameservers. Be sure the IP addresses at the domain registry match the IP address of the server. This may also be caused if your domain's TLD (". com" or ". net" or ". org" for instance) does not match the TLD of the nameserver. This will not cause your DNS to fall short. But it might cause a tiny bit of slowing. It is usually not worrying about.
 
 Missing (stealth) nameservers and Stealth NATURSEKT record leakage
 
